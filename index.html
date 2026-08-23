@@ -1,0 +1,1371 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Zam Zam Perfumes | Luxury Oud & Fragrances</title>
+
+  <meta name="description"
+        content="Zam Zam Perfumes - Premium Oud, Attar and Luxury Fragrances. Visit us at Raypur Kotqadar Road, Chandanwala.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    /* ================================
+       ZAM ZAM PERFUMES
+       PREMIUM LUXURY DESIGN
+    ================================= */
+
+    :root {
+      --black: #080706;
+      --dark: #0f0d0b;
+      --card: #15120f;
+      --gold: #c9a24d;
+      --gold-light: #f1d68a;
+      --cream: #f7f1e5;
+      --muted: #aaa29a;
+      --border: rgba(201,162,77,0.25);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--black);
+      color: var(--cream);
+      font-family: 'Montserrat', sans-serif;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* NAVBAR */
+
+    nav {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      padding: 18px 7%;
+
+      background: rgba(8,7,6,0.78);
+      backdrop-filter: blur(15px);
+
+      border-bottom: 1px solid rgba(201,162,77,0.12);
+    }
+
+    .logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 32px;
+      font-weight: 700;
+      color: var(--gold-light);
+      letter-spacing: 2px;
+    }
+
+    .logo span {
+      display: block;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 8px;
+      letter-spacing: 5px;
+      color: var(--muted);
+      text-align: center;
+      margin-top: -5px;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 35px;
+    }
+
+    nav ul li a {
+      font-size: 12px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #ddd;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: var(--gold-light);
+    }
+
+    .nav-btn {
+      padding: 11px 20px;
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      font-size: 11px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      transition: 0.3s;
+    }
+
+    .nav-btn:hover {
+      background: var(--gold);
+      color: #111;
+    }
+
+    /* HERO */
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+
+      padding: 130px 7% 80px;
+
+      position: relative;
+      overflow: hidden;
+
+      background:
+        radial-gradient(circle at 75% 40%, rgba(130,84,28,0.18), transparent 35%),
+        radial-gradient(circle at 20% 80%, rgba(201,162,77,0.06), transparent 30%),
+        var(--black);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 500px;
+      height: 500px;
+      right: -180px;
+      top: 20%;
+      border: 1px solid rgba(201,162,77,0.16);
+      border-radius: 50%;
+      box-shadow:
+        0 0 0 70px rgba(201,162,77,0.025),
+        0 0 0 140px rgba(201,162,77,0.015);
+    }
+
+    .hero-content {
+      width: 55%;
+      position: relative;
+      z-index: 2;
+    }
+
+    .small-title {
+      color: var(--gold);
+      font-size: 12px;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(65px, 8vw, 120px);
+      line-height: 0.85;
+      font-weight: 500;
+      letter-spacing: -3px;
+      margin-bottom: 30px;
+    }
+
+    .hero h1 em {
+      color: var(--gold-light);
+      font-style: normal;
+    }
+
+    .hero p {
+      max-width: 560px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.9;
+      margin-bottom: 38px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 15px 27px;
+      border: 1px solid var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      font-size: 11px;
+      transition: 0.35s;
+      display: inline-block;
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: #111;
+    }
+
+    .btn-gold:hover {
+      background: var(--gold-light);
+      transform: translateY(-3px);
+    }
+
+    .btn-outline {
+      color: var(--gold-light);
+    }
+
+    .btn-outline:hover {
+      background: rgba(201,162,77,0.1);
+      transform: translateY(-3px);
+    }
+
+    /* PERFUME BOTTLE VISUAL */
+
+    .hero-bottle {
+      position: absolute;
+      right: 10%;
+      bottom: 10%;
+      width: 280px;
+      height: 430px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      animation: float 5s ease-in-out infinite;
+    }
+
+    .bottle-cap {
+      width: 85px;
+      height: 75px;
+      background: linear-gradient(90deg,#8c6b2f,#f2d17a,#806025);
+      border-radius: 8px 8px 2px 2px;
+      box-shadow: 0 10px 35px rgba(201,162,77,0.2);
+    }
+
+    .bottle-neck {
+      width: 120px;
+      height: 35px;
+      background: linear-gradient(90deg,#8a6224,#d5ad57,#76521e);
+      border-radius: 5px;
+    }
+
+    .bottle {
+      width: 210px;
+      height: 260px;
+      border-radius: 18px 18px 35px 35px;
+
+      background:
+        linear-gradient(
+          110deg,
+          rgba(255,255,255,0.08),
+          rgba(94,49,17,0.55),
+          rgba(21,10,4,0.95)
+        );
+
+      border: 1px solid rgba(201,162,77,0.55);
+
+      box-shadow:
+        inset 0 0 30px rgba(255,193,72,0.08),
+        0 30px 80px rgba(0,0,0,0.8);
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .bottle-label {
+      border: 1px solid rgba(201,162,77,0.6);
+      padding: 25px 20px;
+      text-align: center;
+      width: 75%;
+    }
+
+    .bottle-label strong {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 25px;
+      color: var(--gold-light);
+    }
+
+    .bottle-label small {
+      display: block;
+      font-size: 7px;
+      letter-spacing: 3px;
+      margin-top: 8px;
+      color: #ddd;
+    }
+
+    @keyframes float {
+      0%,100% {
+        transform: translateY(0) rotate(1deg);
+      }
+      50% {
+        transform: translateY(-18px) rotate(-1deg);
+      }
+    }
+
+    /* MARQUEE */
+
+    .marquee {
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 15px 0;
+      overflow: hidden;
+      color: var(--gold);
+      letter-spacing: 5px;
+      font-size: 10px;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .marquee-inner {
+      animation: marquee 25s linear infinite;
+    }
+
+    @keyframes marquee {
+      from {
+        transform: translateX(0);
+      }
+      to {
+        transform: translateX(-50%);
+      }
+    }
+
+    /* SECTION */
+
+    section {
+      padding: 110px 7%;
+    }
+
+    .section-head {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 60px;
+    }
+
+    .section-head span {
+      color: var(--gold);
+      font-size: 10px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+    }
+
+    .section-head h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(45px,6vw,75px);
+      font-weight: 500;
+      margin: 12px 0;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      line-height: 1.8;
+      font-size: 14px;
+    }
+
+    /* CATEGORIES */
+
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      gap: 15px;
+    }
+
+    .category {
+      min-height: 260px;
+      border: 1px solid var(--border);
+      background:
+        linear-gradient(
+          145deg,
+          rgba(201,162,77,0.08),
+          rgba(255,255,255,0.01)
+        );
+
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+
+      padding: 28px;
+
+      position: relative;
+      overflow: hidden;
+
+      transition: 0.4s;
+    }
+
+    .category::before {
+      content: "✦";
+      position: absolute;
+      right: 25px;
+      top: 20px;
+      color: var(--gold);
+      font-size: 30px;
+      opacity: 0.5;
+    }
+
+    .category:hover {
+      transform: translateY(-8px);
+      border-color: var(--gold);
+      background: rgba(201,162,77,0.08);
+    }
+
+    .category h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 32px;
+      color: var(--gold-light);
+    }
+
+    .category p {
+      color: var(--muted);
+      font-size: 11px;
+      margin-top: 5px;
+    }
+
+    /* PRODUCTS */
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      gap: 20px;
+    }
+
+    .product {
+      background: var(--card);
+      border: 1px solid rgba(201,162,77,0.14);
+      padding: 18px;
+      transition: 0.4s;
+    }
+
+    .product:hover {
+      transform: translateY(-8px);
+      border-color: rgba(201,162,77,0.5);
+    }
+
+    .product-img {
+      height: 270px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      background:
+        radial-gradient(
+          circle,
+          rgba(201,162,77,0.15),
+          transparent 60%
+        );
+
+      margin-bottom: 20px;
+    }
+
+    .mini-bottle {
+      width: 105px;
+      height: 170px;
+
+      border-radius: 12px 12px 20px 20px;
+
+      background:
+        linear-gradient(
+          110deg,
+          #5d3517,
+          #1a0c05,
+          #8a5b22
+        );
+
+      border: 1px solid rgba(201,162,77,0.6);
+
+      box-shadow:
+        0 25px 45px rgba(0,0,0,0.6);
+    }
+
+    .product h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 28px;
+      color: var(--gold-light);
+    }
+
+    .product .type {
+      color: var(--gold);
+      text-transform: uppercase;
+      font-size: 8px;
+      letter-spacing: 2px;
+      margin: 5px 0 10px;
+    }
+
+    .product p {
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.7;
+      min-height: 55px;
+    }
+
+    .details {
+      margin-top: 15px;
+      padding-top: 15px;
+      border-top: 1px solid rgba(255,255,255,0.07);
+      display: flex;
+      justify-content: space-between;
+      font-size: 9px;
+      color: #aaa;
+    }
+
+    /* BRANDS */
+
+    .brands {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .brand {
+      padding: 18px 30px;
+      border: 1px solid rgba(201,162,77,0.15);
+      color: #c8c1b8;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      transition: 0.3s;
+    }
+
+    .brand:hover {
+      color: var(--gold-light);
+      border-color: var(--gold);
+      transform: translateY(-3px);
+    }
+
+    /* EXPERIENCE */
+
+    .experience {
+      background:
+        linear-gradient(
+          120deg,
+          #0c0907,
+          #17110b,
+          #0a0806
+        );
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .experience-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 70px;
+      align-items: center;
+    }
+
+    .experience h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 65px;
+      font-weight: 500;
+    }
+
+    .experience h2 span {
+      color: var(--gold);
+    }
+
+    .experience p {
+      color: var(--muted);
+      line-height: 2;
+      margin: 20px 0;
+      font-size: 14px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(2,1fr);
+      gap: 15px;
+    }
+
+    .feature {
+      padding: 30px;
+      border: 1px solid var(--border);
+    }
+
+    .feature b {
+      color: var(--gold-light);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 25px;
+    }
+
+    .feature p {
+      font-size: 11px;
+      margin: 8px 0 0;
+      line-height: 1.7;
+    }
+
+    /* VISIT */
+
+    .visit {
+      text-align: center;
+      background:
+        radial-gradient(
+          circle at center,
+          rgba(201,162,77,0.12),
+          transparent 50%
+        );
+    }
+
+    .visit h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(50px,7vw,90px);
+      font-weight: 500;
+    }
+
+    .address {
+      margin: 25px auto;
+      max-width: 600px;
+      color: var(--muted);
+      line-height: 1.8;
+    }
+
+    .address strong {
+      color: var(--gold-light);
+      display: block;
+      margin-bottom: 7px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 60px 7% 30px;
+      background: #050403;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 50px;
+      margin-bottom: 50px;
+    }
+
+    footer h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 35px;
+      color: var(--gold-light);
+      margin-bottom: 15px;
+    }
+
+    footer p,
+    footer a {
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 2;
+    }
+
+    footer a:hover {
+      color: var(--gold-light);
+    }
+
+    .copyright {
+      border-top: 1px solid rgba(255,255,255,0.08);
+      padding-top: 25px;
+      color: #666;
+      font-size: 10px;
+      text-align: center;
+      letter-spacing: 1px;
+    }
+
+    /* WHATSAPP */
+
+    .whatsapp {
+      position: fixed;
+      right: 25px;
+      bottom: 25px;
+      z-index: 999;
+
+      width: 62px;
+      height: 62px;
+
+      border-radius: 50%;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      background: #25D366;
+      color: white;
+
+      font-size: 27px;
+
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% {
+        box-shadow: 0 0 0 0 rgba(37,211,102,0.45);
+      }
+      70% {
+        box-shadow: 0 0 0 15px rgba(37,211,102,0);
+      }
+      100% {
+        box-shadow: 0 0 0 0 rgba(37,211,102,0);
+      }
+    }
+
+    /* MOBILE */
+
+    @media(max-width: 900px) {
+
+      nav {
+        padding: 15px 5%;
+      }
+
+      nav ul {
+        display: none;
+      }
+
+      .hero {
+        min-height: 900px;
+        padding: 120px 7% 80px;
+        align-items: flex-start;
+      }
+
+      .hero-content {
+        width: 100%;
+      }
+
+      .hero h1 {
+        font-size: 70px;
+      }
+
+      .hero-bottle {
+        right: 50%;
+        transform: translateX(50%) scale(0.75);
+        bottom: 20px;
+      }
+
+      .categories,
+      .products {
+        grid-template-columns: repeat(2,1fr);
+      }
+
+      .experience-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media(max-width: 600px) {
+
+      section {
+        padding: 80px 5%;
+      }
+
+      .hero h1 {
+        font-size: 58px;
+      }
+
+      .categories,
+      .products {
+        grid-template-columns: 1fr;
+      }
+
+      .features {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-bottle {
+        transform: translateX(50%) scale(0.62);
+      }
+
+      .brand {
+        width: 100%;
+        text-align: center;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+
+  <nav>
+
+    <a href="#home" class="logo">
+      ZAM ZAM
+      <span>PERFUMES</span>
+    </a>
+
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#collection">Collection</a></li>
+      <li><a href="#brands">Brands</a></li>
+      <li><a href="#about">Our Story</a></li>
+      <li><a href="#visit">Visit Us</a></li>
+    </ul>
+
+    <a
+      class="nav-btn"
+      href="https://wa.me/918923133934?text=Hello%20Zam%20Zam%20Perfumes%2C%20I%20want%20to%20visit%20your%20store."
+      target="_blank">
+      WhatsApp
+    </a>
+
+  </nav>
+
+
+  <!-- HERO -->
+
+  <section class="hero" id="home">
+
+    <div class="hero-content">
+
+      <div class="small-title">
+        Luxury Fragrance House
+      </div>
+
+      <h1>
+        Discover<br>
+        Your <em>Signature</em><br>
+        Scent.
+      </h1>
+
+      <p>
+        Welcome to <strong>Zam Zam Perfumes</strong> — where
+        timeless Oud, Attar and modern luxury fragrances
+        come together. Find a fragrance that becomes
+        part of your identity.
+      </p>
+
+      <div class="hero-buttons">
+
+        <a href="#collection" class="btn btn-gold">
+          Explore Collection
+        </a>
+
+        <a
+          href="https://wa.me/918923133934?text=Hello%20Zam%20Zam%20Perfumes%2C%20I%20want%20to%20visit%20your%20store."
+          target="_blank"
+          class="btn btn-outline">
+          ✦ Visit via WhatsApp
+        </a>
+
+      </div>
+
+    </div>
+
+
+    <!-- Decorative Bottle -->
+
+    <div class="hero-bottle">
+
+      <div class="bottle-cap"></div>
+
+      <div class="bottle-neck"></div>
+
+      <div class="bottle">
+
+        <div class="bottle-label">
+
+          <strong>ZAM ZAM</strong>
+
+          <small>
+            OUD • ATTAR • PERFUMES
+          </small>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- MARQUEE -->
+
+  <div class="marquee">
+
+    <div class="marquee-inner">
+
+      OUD • ATTAR • LUXURY FRAGRANCE • SIGNATURE SCENTS •
+      PREMIUM PERFUMES • ARABIAN COLLECTION • OUD • ATTAR •
+      LUXURY FRAGRANCE • SIGNATURE SCENTS • PREMIUM PERFUMES •
+
+    </div>
+
+  </div>
+
+
+  <!-- CATEGORIES -->
+
+  <section>
+
+    <div class="section-head">
+
+      <span>Explore Your Scent</span>
+
+      <h2>Fragrance Collections</h2>
+
+      <p>
+        Choose your mood, your personality and your signature.
+        From deep Arabian Oud to fresh everyday fragrances.
+      </p>
+
+    </div>
+
+
+    <div class="categories">
+
+      <div class="category">
+        <h3>Oud</h3>
+        <p>Deep • Woody • Royal</p>
+      </div>
+
+      <div class="category">
+        <h3>Attar</h3>
+        <p>Traditional • Rich • Long Lasting</p>
+      </div>
+
+      <div class="category">
+        <h3>Men</h3>
+        <p>Bold • Powerful • Elegant</p>
+      </div>
+
+      <div class="category">
+        <h3>Women</h3>
+        <p>Floral • Sensual • Sophisticated</p>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- COLLECTION -->
+
+  <section id="collection">
+
+    <div class="section-head">
+
+      <span>Zam Zam Selection</span>
+
+      <h2>Signature Collection</h2>
+
+      <p>
+        A curated selection of fragrances for every occasion.
+      </p>
+
+    </div>
+
+
+    <div class="products">
+
+
+      <div class="product">
+
+        <div class="product-img">
+          <div class="mini-bottle"></div>
+        </div>
+
+        <h3>Royal Oud</h3>
+
+        <div class="type">
+          Oud Collection
+        </div>
+
+        <p>
+          Deep woody oud with warm amber and
+          a luxurious oriental character.
+        </p>
+
+        <div class="details">
+          <span>WOODY</span>
+          <span>LONG LASTING</span>
+        </div>
+
+      </div>
+
+
+      <div class="product">
+
+        <div class="product-img">
+          <div class="mini-bottle"></div>
+        </div>
+
+        <h3>Arabian Musk</h3>
+
+        <div class="type">
+          Attar Collection
+        </div>
+
+        <p>
+          Smooth musk with warm oriental notes,
+          perfect for everyday elegance.
+        </p>
+
+        <div class="details">
+          <span>MUSKY</span>
+          <span>UNISEX</span>
+        </div>
+
+      </div>
+
+
+      <div class="product">
+
+        <div class="product-img">
+          <div class="mini-bottle"></div>
+        </div>
+
+        <h3>Amber Noir</h3>
+
+        <div class="type">
+          Signature Collection
+        </div>
+
+        <p>
+          Rich amber, spices and woods blended
+          into a sophisticated evening fragrance.
+        </p>
+
+        <div class="details">
+          <span>AMBER</span>
+          <span>EVENING</span>
+        </div>
+
+      </div>
+
+
+      <div class="product">
+
+        <div class="product-img">
+          <div class="mini-bottle"></div>
+        </div>
+
+        <h3>Royal Rose</h3>
+
+        <div class="type">
+          Women's Collection
+        </div>
+
+        <p>
+          Elegant rose combined with soft musk
+          and a luxurious floral finish.
+        </p>
+
+        <div class="details">
+          <span>FLORAL</span>
+          <span>PREMIUM</span>
+        </div>
+
+      </div>
+
+
+    </div>
+
+  </section>
+
+
+  <!-- BRANDS -->
+
+  <section id="brands">
+
+    <div class="section-head">
+
+      <span>Explore Fragrance Houses</span>
+
+      <h2>Featured Brands</h2>
+
+      <p>
+        We can showcase selected international and Arabian
+        fragrance houses alongside our own Zam Zam collection.
+      </p>
+
+    </div>
+
+
+    <div class="brands">
+
+      <div class="brand">Dior</div>
+      <div class="brand">Chanel</div>
+      <div class="brand">Tom Ford</div>
+      <div class="brand">Creed</div>
+      <div class="brand">Lattafa</div>
+      <div class="brand">Armaf</div>
+      <div class="brand">Maison Alhambra</div>
+      <div class="brand">Zam Zam</div>
+
+    </div>
+
+  </section>
+
+
+  <!-- EXPERIENCE -->
+
+  <section class="experience" id="about">
+
+    <div class="experience-grid">
+
+      <div>
+
+        <div class="small-title">
+          The Zam Zam Experience
+        </div>
+
+        <h2>
+          More Than<br>
+          A <span>Perfume.</span>
+        </h2>
+
+        <p>
+          At Zam Zam Perfumes, we believe fragrance is not
+          just something you wear — it is something people
+          remember about you.
+        </p>
+
+        <p>
+          Explore rich Oud, traditional Attar and modern
+          signature fragrances carefully selected for
+          different personalities and occasions.
+        </p>
+
+        <a href="#visit" class="btn btn-gold">
+          Visit Our Store
+        </a>
+
+      </div>
+
+
+      <div class="features">
+
+        <div class="feature">
+          <b>01</b>
+          <p>
+            Premium Oud & Attar Selection
+          </p>
+        </div>
+
+        <div class="feature">
+          <b>02</b>
+          <p>
+            Fragrances for Men & Women
+          </p>
+        </div>
+
+        <div class="feature">
+          <b>03</b>
+          <p>
+            Signature & Luxury Collections
+          </p>
+        </div>
+
+        <div class="feature">
+          <b>04</b>
+          <p>
+            Personal Fragrance Guidance
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- VISIT -->
+
+  <section class="visit" id="visit">
+
+    <div class="small-title">
+      Come Experience The Fragrance
+    </div>
+
+    <h2>
+      Visit Zam Zam
+    </h2>
+
+    <div class="address">
+
+      <strong>📍 Our Store</strong>
+
+      Raypur Kotqadar Road,<br>
+      Chandanwala
+
+    </div>
+
+
+    <div class="hero-buttons"
+         style="justify-content:center;">
+
+      <!-- WhatsApp Visit -->
+
+      <a
+        class="btn btn-gold"
+        target="_blank"
+        href="https://wa.me/918923133934?text=Hello%20Zam%20Zam%20Perfumes%2C%20I%20want%20to%20visit%20your%20store.%20Please%20share%20the%20best%20time%20to%20visit.">
+
+        💬 WhatsApp to Visit
+
+      </a>
+
+
+      <!-- Google Maps -->
+
+      <a
+        class="btn btn-outline"
+        target="_blank"
+        href="https://www.google.com/maps/search/?api=1&query=Raypur+Kotqadar+Road+Chandanwala">
+
+        📍 Get Directions
+
+      </a>
+
+    </div>
+
+    <p style="
+      margin-top:25px;
+      color:#888;
+      font-size:11px;
+    ">
+
+      WhatsApp: +91 89231 33934
+
+    </p>
+
+  </section>
+
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <div class="footer-grid">
+
+      <div>
+
+        <h3>Zam Zam Perfumes</h3>
+
+        <p>
+          Luxury Oud • Attar • Perfumes
+        </p>
+
+        <p>
+          A fragrance destination where
+          tradition meets modern luxury.
+        </p>
+
+      </div>
+
+
+      <div>
+
+        <h3>Explore</h3>
+
+        <p><a href="#collection">Collections</a></p>
+        <p><a href="#brands">Brands</a></p>
+        <p><a href="#about">Our Story</a></p>
+        <p><a href="#visit">Visit Us</a></p>
+
+      </div>
+
+
+      <div>
+
+        <h3>Contact</h3>
+
+        <p>
+          📱
+          <a href="https://wa.me/918923133934"
+             target="_blank">
+             +91 89231 33934
+          </a>
+        </p>
+
+        <p>
+          📍 Raypur Kotqadar Road,
+          Chandanwala
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <div class="copyright">
+
+      © 2026 Zam Zam Perfumes.
+      All Rights Reserved.
+
+    </div>
+
+  </footer>
+
+
+  <!-- FLOATING WHATSAPP -->
+
+  <a
+    class="whatsapp"
+    href="https://wa.me/918923133934?text=Hello%20Zam%20Zam%20Perfumes%2C%20I%20want%20to%20know%20more%20about%20your%20perfumes."
+    target="_blank"
+    aria-label="WhatsApp">
+
+    ☎
+
+  </a>
+
+
+  <!-- SIMPLE SCROLL ANIMATION -->
+
+  <script>
+
+    const elements =
+      document.querySelectorAll(
+        '.category, .product, .feature, .brand'
+      );
+
+    const observer =
+      new IntersectionObserver(
+        entries => {
+
+          entries.forEach(entry => {
+
+            if(entry.isIntersecting) {
+
+              entry.target.style.opacity = "1";
+              entry.target.style.transform =
+                "translateY(0)";
+
+            }
+
+          });
+
+        },
+        {
+          threshold: 0.1
+        }
+      );
+
+
+    elements.forEach(el => {
+
+      el.style.opacity = "0";
+      el.style.transform = "translateY(25px)";
+      el.style.transition = "0.7s ease";
+
+      observer.observe(el);
+
+    });
+
+  </script>
+
+</body>
+</html>
+```
